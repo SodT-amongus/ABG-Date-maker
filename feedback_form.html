@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABG Feedback Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: rgba(207, 249, 188, 1);
+        font-family: "Lexend", sans-serif;
+        display:flex;
+        flex-direction: column;
+      }
+      #boba {
+        width: 300px;
+        height: 300px;
+        margin-left: 520px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>ABG Feedback Form</h1>
+    <p>Thank you for choosing us to envision your dream ABG.</p>
+    <main>
+      <form method="POST" action="https://ABG-feedback.ABGfinder.org">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="full-name">Name (required):</label>
+          <input
+            type="text"
+            id="full-name"
+            name="name"
+            placeholder="e.g., John Doe"
+            required
+            size="20"
+          />
+
+          <label for="email">Email address (required):</label>
+          <input
+            placeholder="example@email.com"
+            required
+            id="email"
+            type="email"
+            name="email"
+            size="20"
+          />
+          <label for="age">Age (optional):</label>
+          <input type="number" name="age" id="age" min="3" max="100" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Is this your first time using our website?</legend>
+          <input id="yes-option" type="radio" name="ABG-finder" />
+          <label for="yes-option">Yes</label>
+          <input id="no-option" type="radio" name="ABG-finder" />
+          <label for="no-option">No</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>
+            Why did you choose our website to find a ABG? (Check all that apply)
+          </legend>
+
+          <input type="checkbox" id="ads" name="ads" value="ads" />
+          <label for="ads">Social Media Ads</label>
+
+          <input
+            type="checkbox"
+            id="recommendation"
+            name="recommendation"
+            value="recommendation"
+          />
+          <label for="recommendation">Personal Recommendation</label>
+
+          <input
+            type="checkbox"
+            id="location"
+            name="location"
+            value="location"
+          />
+          <label for="location">Location</label>
+
+          <input
+            checked
+            type="checkbox"
+            id="reputation"
+            name="reputation"
+            value="reputation"
+          />
+          <label for="reputation">Reputation</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Ratings</legend>
+
+          <label for="service">How was the service?</label>
+
+          <select name="service" id="service">
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option selected value="excellent">Excellent</option>
+          </select>
+
+          <label for="ABG">How was the date?</label>
+
+          <select name="ABG" id="ABG">
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option selected value="excellent">Excellent</option>
+          </select>
+        </fieldset>
+
+        <p>Other Comments?</p>
+        <br />
+        <textarea cols="175" rows="10" name="comments" id="comments"></textarea>
+      </form>
+        <img id="boba" src="https://i.postimg.cc/0QKG8HkD/New-Piskel.png">
+    </main>
+  </body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABG Date Itinerary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body{
+          background-color: rgba(207, 249, 188, 1);
+          font-family: "Lexend", sans-serif;
+      }
+      #description{
+        text-align:center;
+    }
+      #heading{
+          margin-top: 70px;
+          font-size: 50px;
+          font-family: sans-serif;
+          text-align: center;
+      }
+
+      #Vivi{
+          width: 350px;
+          height: 350px;
+          padding-bottom:20px
+      }
+
+      #Ava{
+          padding-top:20px;
+          width: 350px;
+          height: 350px;
+          padding-bottom: 20px
+      }
+
+      #goon{
+          display: flex;
+          flex-direction: row;
+          justify-content: space-evenly;
+      }
+
+      #profile{
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+          width: 30%;
+      }
+
+      #dateBtn{
+         align-items: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        top: 0;
+        position: fixed;
+        width: 100%;
+        z-index: 1;
+        line-height: 1.5;
+        background-color: rgba(252, 167, 233, 1);
+        text-align: left;
+      "
+    >
+      <a
+        style="
+          float: left;
+          width: auto;
+          border: none;
+          display: block;
+          outline: 0;
+          color: black;
+          background-color: white;
+          padding: 12px 24px;
+          font-size: 18px;
+        "
+        href=""
+        >Home</a
+      >
+      <a
+        style="
+          padding: 12px 24px;
+          font-size: 18px;
+          float: left;
+          display: block;
+          color: white;
+          background-color: rgba(252, 167, 233, 1);
+        "
+        href="feedback_form.html"
+        target="_blank"
+        >Feedback</a
+      >
+      <a
+        style="
+          padding: 12px 24px;
+          font-size: 18px;
+          float: left;
+          display: block;
+          color: white;
+          background-color: rgba(252, 167, 233, 1);
+        "
+        href="Generator.html"
+        target="_blank"
+        >Date Generator</a
+      >
+    </div>
+    <div>
+      <h1 id="heading">Dream Date with California Girls</h1>
+      <br>
+      <br>
+      <h4 id="description">
+        This is where you can find your dream ABGs that are closest to you but
+        were not forcing them to like you so you gotta look somewhat good. Yeah
+        we're just a finder you gotta do the rest yourself buddy.
+      </h4>
+      <h2>The Actual Finder</h2>
+      <p>
+        This is where you find your ABGs. As you can see there are already two
+        ABGs closest to you.
+      </p>
+    </div>
+    <div id="goon">
+      <div
+        id="profile"
+        style="
+          padding: 10px;
+          border: 4px solid green;
+          border-radius: 10px;
+          background-color: #7eeb7eff;
+          box-shadow: 10px 10px 10px;
+        "
+      >
+        <img
+          src="https://i1.sndcdn.com/artworks-mfFczfh3pCtWxywF-2zuzEw-t500x500.jpg"
+          id="Vivi"
+        />
+        <figcaption style="max-width: 50%">
+          This is Vivian, an Asian <strong>BADDIE</strong> from Northern
+          California who lives 2 miles away. If you think you are
+          <em>rizzy</em> enough to pull her, click the button below to learn
+          more
+        </figcaption>
+        <br>
+        <button style="border-radius: 1px; width = 80px; box-shadow: 3px 3px 3px; font-family: Lexend" onclick="info()">More Info</button>
+        <p id="date1">Additional information will display here...</p>
+        <script>
+          function info() {
+            document.getElementById("date1").innerHTML =
+              "Vivi listens to Keshi and to let her emotions out by painting or playing her guitar.  Vivi tends to be nonchalant, judgy, and will not talk to you unless she perceives you as cool. Vivi's favorite subject is art although shes quite smart in stem. She loves to go to concerts and hang out at local coffee shops, but absolutely despises labubus.";
+          }
+        </script>
+      </div>
+      <div
+        id="profile"
+        style="
+          padding-right: 10px;
+          border: 4px solid white;
+          border-radius: 10px;
+          display: flex;
+          justify-content: center;
+          background-color: pink;
+          box-shadow: 10px 10px 10px;
+        "
+      >
+        <img
+          src="https://i.pinimg.com/736x/0e/7f/de/0e7fde3998f03623bf6bbeb8d0e896fa.jpg"
+          alt="This is Ava and she is 3.5 miles away, and is a Southern Californian cutie."
+          id="Ava"
+        />
+        <figcaption style="max-width: 50%">
+          This is Ava, an Asian cutie from Southern California who lives 3.5
+          miles away. She is a <strong>SHOUJO</strong> girl in real life! If you
+          think you have enough <em>money</em> to fund her Sanrio Addiction,
+          click the button below to learn more
+        </figcaption>
+        <br>
+        <button style="border-radius: 1px; width = 80px; box-shadow: 3px 3px 3px; font-family: Lexend" onclick="info2()">More Info</button>
+        <p id="date2">Additional information will display here...</p>
+        <script>
+          function info2() {
+            document.getElementById("date2").innerHTML =
+              "Ava is bubbly, hyper, and an optimist to the core! She loves Sanrio with her favorite characters being my melody and Hello Kitty. She tends to be confident but can get sensitive  at times. She loves shopping and surprises. Her favorite activities include cafe hopping (to get copious amounts of matcha #irondeficenty), going to concerts (Laufey and Beadoobee are her favs), and singing in the car. Who knows maybe her next cafe will be with you?";
+          }
+        </script>
+      </div>
+    </div>
+ <h3>Now Choose which one you want to date</h3> 
+<select name="chose" id="chose">
+  <option value="">--Choose--</option>
+  <option value="Ava">Ava</option>
+  <option value="Vivian">Vivian</option>
+</select>
+
+<p id="result"></p>
+<button id="dateBtn" style="display:none; border-radius: 50%; width = 60px; box-shadow: 3px 3px 3px; width:200px; height:200px; background-color:#e670d8; font-size: 24px; font-family: cursive">Go on a date</button>
+
+<!-- Confetti canvas -->
+<canvas id="confetti" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;"></canvas>
+
+<script>
+// simple confetti
+const canvas = document.getElementById("confetti");
+const ctx = canvas.getContext("2d");
+canvas.width = innerWidth;
+canvas.height = innerHeight;
+
+function confetti() {
+  const pieces = [];
+  for (let i = 0; i < 150; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height - canvas.height,
+      size: 5 + Math.random() * 10,
+      speed: 2 + Math.random() * 3,
+      color: `hsl(${Math.random()*360},100%,50%)`
+    });
+  }
+
+  function update() {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    pieces.forEach(p => {
+      p.y += p.speed;
+      if (p.y > canvas.height) p.y = -10;
+      ctx.fillStyle = p.color;
+      ctx.fillRect(p.x, p.y, p.size, p.size);
+    });
+    requestAnimationFrame(update);
+  }
+  update();
+}
+
+// logic
+document.getElementById("chose").addEventListener("change", function() {
+  const name = this.value;
+  if (!name) return;
+
+  document.getElementById("result").textContent =
+    "Congrats on choosing " + name + " now click on the button to go on a date with her.";
+
+  document.getElementById("dateBtn").style.display = "inline-block";
+
+  confetti();
+});
+</script>
+
+  </body>
+</html>
